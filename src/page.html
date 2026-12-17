@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Usage overview</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 52'%3E%3Crect width='52' height='52' fill='%23e20074'/%3E%3Cpath fill='white' d='M9 8h34v12h-3c-1-7-3-10-10-10v27q0 4 6 4v3H16v-3q6 0 6-4V10C15 10 13 13 12 20H9zM7 23h8v8H7zm30 0h8v8h-8z'/%3E%3C/svg%3E">
+<style>/*STYLE*/</style>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="brand" viewBox="0 0 52 52">
+    <path fill="currentColor" d="M0 0h52v52H0z"/>
+    <path fill="var(--letter,#fff)" d="M9 8h34v12h-2.6c-1-6.3-3.1-9.5-9.1-9.5h-1.4V37c0 3.1.9 4.5 6.2 4.5V44H15.9v-2.5c5.3 0 6.2-1.4 6.2-4.5V10.5h-1.4c-6 0-8.1 3.2-9.1 9.5H9zM6.7 23.4h8.2v8.2H6.7zm30.4 0h8.2v8.2h-8.2z"/>
+  </symbol>
+  <symbol id="chevron" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 2v19M3 12l9 9 9-9"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="10.3" cy="10.3" r="8.3"/><path d="m16 16 6 6"/></symbol>
+  <symbol id="support" viewBox="0 0 24 24"><path d="M2 3h20v15H8l-6 4z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="cart" viewBox="0 0 24 24"><path d="M1 3h4l3 13h11l3-10H6m3 14h1m8 0h1"/></symbol>
+  <symbol id="upload" viewBox="0 0 24 24"><path d="M12 16V3M6 9l6-6 6 6M3 15v6h18v-6"/></symbol>
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v14m-6-6 6 6 6-6M3 15v6h18v-6"/></symbol>
+  <symbol id="calendar" viewBox="0 0 24 24"><path d="M3 5h18v16H3zM3 10h18M7 2v5m10-5v5"/></symbol>
+  <symbol id="filter" viewBox="0 0 24 24"><path d="M2 7h5m5 0h10M2 17h10m5 0h5"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="14.5" cy="17" r="2.5"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m3 12 6 6L21 5"/></symbol>
+  <symbol id="file" viewBox="0 0 24 24"><path d="M5 2h10l5 5v15H5zm10 0v6h5m-11 5h7m-7 4h7"/></symbol>
+  <symbol id="instagram" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" stroke-width="2.2"/><circle cx="12" cy="12" r="5" stroke-width="2.2"/><circle cx="18" cy="6" r="1.45" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="facebook" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 1a11 11 0 0 0-1.7 21.88v-7.7H7.5v-3.22h2.8V9.5c0-2.8 1.66-4.38 4.16-4.38 1.22 0 2.48.23 2.48.23v2.74h-1.47c-1.4 0-1.82.86-1.82 1.76v2.12h3.16l-.5 3.22h-2.66v7.69A11 11 0 0 0 12 1"/></symbol>
+  <symbol id="x-social" viewBox="0 0 24 24"><path d="M2 2h6l14 20h-6zM21 2l-7.3 8.4M3 22l7.4-8.4"/></symbol>
+  <symbol id="youtube" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M12 4C1 4 .5 4.5.5 12s.5 8 11.5 8 11.5-.5 11.5-8S23 4 12 4m-2 4.6 6 3.4-6 3.4z"/></symbol>
+</svg>
+<a href="#main" class="skip">Skip to usage</a>
+<header id="top">
+  <div class="wide bar">
+    <button type="button" data-do="navigation" class="mobile-toggle" aria-label="Open navigation"><svg class="icon"><use href="#menu"/></svg></button>
+    <button type="button" class="logo" data-do="calls" aria-label="T-Mobile usage viewer home"><svg><use href="#brand"/></svg></button>
+    <nav class="links primary-links" aria-label="Main">
+      <button data-do="billing">Bill &amp; pay</button>
+      <button data-do="summary" title="Usage summary">Usage</button>
+      <button data-do="account">Account</button>
+      <button data-do="shop">Shop <svg class="icon"><use href="#chevron"/></svg></button>
+      <a href="https://www.t-mobile.com/benefits" target="_blank" rel="noopener noreferrer">Benefits</a>
+    </nav>
+    <nav class="links utilities" aria-label="Tools">
+      <button data-do="upload" class="upload-link"><svg class="icon"><use href="#upload"/></svg>Upload files</button>
+      <button data-do="help" class="desktop-only"><svg class="icon"><use href="#support"/></svg>Contact &amp; support<svg class="icon"><use href="#chevron"/></svg></button>
+      <a class="desktop-only" href="https://www.t-mobile.com/cart" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#cart"/></svg> Cart</a>
+      <button data-do="search" class="desktop-only"><svg class="icon"><use href="#search"/></svg>Search</button>
+      <button data-do="account" class="profile"><span id="profile-name">My files</span><svg class="icon"><use href="#chevron"/></svg></button>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <div id="context" class="narrow"></div>
+  <section id="stats" aria-label="Usage totals"></section>
+  <div id="content" class="narrow"></div>
+</main>
+<footer>
+  <div class="notch"></div>
+  <div class="wide foot-top">
+    <div class="foot-connect"><b>Connect with T-Mobile</b><div class="social"></div>
+    <div class="languages"><a href="https://www.t-mobile.com/" target="_blank" rel="noopener noreferrer" lang="en">English</a>
+      <a href="https://es.t-mobile.com/" target="_blank" rel="noopener noreferrer" lang="es">Español</a></div>
+    </div>
+    <div class="foot-links">
+      <button data-do="help">Support</button>
+      <a href="https://www.t-mobile.com/contact-us" target="_blank" rel="noopener noreferrer">Contact us</a>
+      <a href="https://www.t-mobile.com/stores/locator" target="_blank" rel="noopener noreferrer">Store locator</a>
+      <a href="https://www.t-mobile.com/coverage/coverage-map" target="_blank" rel="noopener noreferrer">Coverage</a>
+      <a href="https://www.t-mobile.com/" target="_blank" rel="noopener noreferrer">T-Mobile.com</a>
+    </div>
+  </div>
+  <div class="foot-bottom"><div class="wide bottom-inner">
+    <button data-do="calls" aria-label="Back to calls" class="foot-logo"><svg><use href="#brand"/></svg></button>
+    <div class="legal">
+      <div class="foot-links">
+        <a href="https://www.t-mobile.com/our-story" target="_blank" rel="noopener noreferrer">About</a>
+        <a href="https://investor.t-mobile.com/" target="_blank" rel="noopener noreferrer">Investor relations</a>
+        <a href="https://www.t-mobile.com/news" target="_blank" rel="noopener noreferrer">Press</a>
+        <a href="https://careers.t-mobile.com/" target="_blank" rel="noopener noreferrer">Careers</a>
+        <a href="https://www.telekom.com/en" target="_blank" rel="noopener noreferrer">Deutsche Telekom</a>
+        <a href="https://www.t-mobile.com/promo/puerto-rico" target="_blank" rel="noopener noreferrer">Puerto Rico</a>
+      </div>
+      <div class="foot-links">
+        <a href="https://www.t-mobile.com/privacy-center/privacy-notices/t-mobile-privacy-notice" target="_blank" rel="noopener noreferrer">Privacy Notice</a>
+        <a href="https://www.t-mobile.com/privacy-center" target="_blank" rel="noopener noreferrer">Privacy Center</a>
+        <a href="https://www.t-mobile.com/responsibility/consumer-info" target="_blank" rel="noopener noreferrer">Consumer information</a>
+        <a href="https://www.t-mobile.com/responsibility/consumer-info/policies/terms-and-conditions" target="_blank" rel="noopener noreferrer">Terms &amp; conditions</a>
+        <a href="https://www.t-mobile.com/accessibility" target="_blank" rel="noopener noreferrer">Accessibility</a>
+        <button data-do="help">About this viewer</button>
+        <button data-do="license">Licenses</button>
+      </div>
+      <p>Independent usage viewer. Your records stay in this browser. T-Mobile and the T logo are trademarks of Deutsche Telekom AG.</p>
+    </div>
+    <div class="social"></div>
+  </div></div>
+</footer>
+<dialog id="modal" aria-labelledby="dialog-title"></dialog>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<input type="file" id="file-picker" accept=".csv,.tsv,.xls,.xlsx,.xlsb,.xlsm" multiple hidden>
+<template id="license">/*LICENSE*/</template>
+<script>/*LIBRARY*/</script>
+<script>/*MODEL*/</script>
+<script>const loadedExports = /*INPUT*/, loadedName = /*NAME*/;
+/*APP*/</script>
+</body>
+</html>
