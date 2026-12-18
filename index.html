@@ -35,7 +35,6 @@ svg{display:block;width:100%;height:100%}
 .links>a,.links>button{min-height:44px;gap:6px}
 .links .icon{height:17px;width:17px}
 .utilities{gap:24px;margin-left:auto}
-.utilities .upload-link{margin-right:10px}
 .links .profile{padding:0 19px;background:var(--pink);height:48px;justify-content:center;min-width:98px}
 .profile span{text-overflow:ellipsis;overflow:hidden;white-space:nowrap;max-width:112px}
 .links .profile:hover{text-decoration:none;background:#bf0062}
@@ -217,7 +216,6 @@ dialog input[type="checkbox"]{width:19px;height:19px;accent-color:var(--pink);ma
 @media(max-width:1170px){
   .bar{gap:16px}
   .links{gap:13px;font-size:13px}
-  .utilities .upload-link{margin:0}
   .links .profile{min-width:82px;padding-inline:13px}
 }
 @media(max-width:990px){
@@ -316,7 +314,6 @@ dialog input[type="checkbox"]{width:19px;height:19px;accent-color:var(--pink);ma
   .foot-connect{gap:16px}
 }
 @media(max-width:349px){
-  .links .upload-link svg{display:none}
   .period{display:block}
   .period-link{font-size:13px;min-height:36px}
   .calls-table th:last-child button{display:block}
@@ -385,7 +382,6 @@ dialog input[type="checkbox"]{width:19px;height:19px;accent-color:var(--pink);ma
       <a href="https://www.t-mobile.com/benefits" target="_blank" rel="noopener noreferrer">Benefits</a>
     </nav>
     <nav class="links utilities" aria-label="Tools">
-      <button data-do="upload" class="upload-link"><svg class="icon"><use href="#upload"/></svg>Upload files</button>
       <button data-do="help" class="desktop-only"><svg class="icon"><use href="#support"/></svg>Contact &amp; support<svg class="icon"><use href="#chevron"/></svg></button>
       <a class="desktop-only" href="https://www.t-mobile.com/cart" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#cart"/></svg> Cart</a>
       <button data-do="search" class="desktop-only"><svg class="icon"><use href="#search"/></svg>Search</button>

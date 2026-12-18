@@ -4,7 +4,7 @@ Open **index.html** in a modern browser or serve that single file on a static we
 
 ## Import and explore
 
-1. Select **Upload files** or drop your CSV or Excel exports onto the page. Select all files for one line together. The viewer recognizes T-Mobile’s leading “Usage for” and “Total use” rows.
+1. Select **Account → Upload and manage files**, choose **Choose files** on the empty page, or drop your CSV or Excel exports onto the page. On a phone, tap your name to open Account. Select all files for one line together. The viewer recognizes T-Mobile’s leading “Usage for” and “Total use” rows.
 2. The first imported line uses the project's default name, **Andre**, with the number from the file. Use **Account** to choose a line, edit the name or change the billing start day. Use **Pick a billing period** for a period, custom range or **All records**.
 3. Select **Usage overview** for totals. Select **Data**, **Calls** or **Messages** for history.
 4. Search by number or text. Select the sliders in the search field for filters or **Show all original columns**. Choose a heading to change the sort order. Select a record for its exact source fields, file and row number.
